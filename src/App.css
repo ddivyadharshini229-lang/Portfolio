@@ -1,0 +1,51 @@
+body{
+  margin:0;
+  font-family:Arial;
+  text-align:center;
+  background:#f3eaff;
+}
+
+
+header{
+  background:#6a0dad;
+  color:white;
+  padding:20px;
+}
+
+
+nav a{
+  color:white;
+  margin:10px;
+}
+
+
+.hero{
+  background:#9b30ff;
+  color:white;
+  padding:50px;
+}
+
+
+.about{
+  background:white;
+  width:70%;
+  margin:30px auto;
+  padding:30px;
+  border-radius:15px;
+}
+
+
+.about img{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+}
+
+
+button{
+  background:#6a0dad;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  margin:10px;
+}
